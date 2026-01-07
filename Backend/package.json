@@ -1,0 +1,36 @@
+{
+  "name": "backend",
+  "version": "2.0.0",
+  "description": "Xtore Backend API with MySQL Database",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "setup-db": "node config/setup_database.js",
+    "test-mysql": "node test-mysql-connection.js",
+    "test": "npm run test-mysql"
+  },
+  "keywords": [
+    "express",
+    "mysql",
+    "api",
+    "ecommerce",
+    "xtore"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.0.2",
+    "mysql2": "^3.15.3",
+    "nodemon": "^3.1.11"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
